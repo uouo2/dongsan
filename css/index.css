@@ -1,0 +1,508 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'batangb';
+    src: url(../font/경기천년바탕OTF_Bold.otf);
+}
+
+@font-face {
+    font-family: 'batangr';
+    src: url(../font/경기천년바탕OTF_Regular.otf);
+}
+
+@font-face {
+    font-family: 'titlel';
+    src: url(../font/경기천년제목OTF_Light.otf);
+}
+
+@font-face {
+    font-family: 'titlem';
+    src: url(../font/경기천년제목OTF_Medium.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul,
+li,
+a {
+    list-style: none;
+    text-decoration: none;
+    color: inherit;
+    font-family: 'titlel';
+    font-size: 1.2rem;
+}
+
+/* 헤더 */
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+/* 상위 메뉴 */
+.dropdown>ul {
+    display: flex;
+    gap: 40px;
+}
+
+.dropdown ul li {
+    position: relative;
+}
+
+.dropdown ul li>a {
+    display: block;
+    padding: 50px 30px;
+    color: #fff;
+    text-align: center;
+}
+
+/* 드롭다운 */
+.dropdown ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    flex-direction: column;
+    z-index: 999;
+}
+
+.dropdown ul li ul li a {
+    text-align: center;
+    padding: 25px 30px;
+    color: #fff;
+    white-space: nowrap;
+}
+
+/* 호버 */
+.dropdown ul li:hover ul {
+    display: flex;
+}
+
+.dropdown>ul li:hover>a {
+    color: rgb(91, 167, 67);
+}
+
+.dropdown ul li ul li:hover a {
+    color: rgb(91, 167, 67);
+    border-bottom: 2px solid #fff;
+}
+
+/* 초록도트 */
+.menu-greendot {
+    position: relative
+}
+.menu-greendot>a::after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: rgb(91, 167, 67);
+    border-radius: 50px;
+    position: absolute;
+    top: 40px; left: 10px;
+    box-shadow: 0 0 10px 0px white;
+    display: none;
+}
+.menu-greendot:hover > a::after {
+    display: block;
+}
+
+/* 메인 */
+main h1,
+h2,
+h3,
+p {
+    color: #fff;
+}
+
+/* 슬라이드 */
+.slide {
+    width: 100%;
+    height: 100vh;
+}
+.mySwiper {
+    width: 100%;
+    height: 100vh;
+}
+.mySwiper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    margin: 0 auto;
+}
+.mySwiper h1, .mySwiper h2 {
+    position: absolute;
+    color: #fff;
+}
+.mySwiper h1 {
+    top: 58%; left: 10%;
+}
+.mySwiper h2:nth-child(1){
+    top: 20%; right: 10%;
+}
+.mySwiper h2:nth-child(2){
+    top: 68%; left: 10%;
+}
+.mySwiper h2:nth-child(3){
+    top: 75%; left: 10%;
+}
+.swiper-slide h2 span {
+    font-size: 2.5rem;
+}
+
+.animate__fadeInLeft, .animate__fadeInRight, .animate__fadeIn {
+    animation-duration : 2s
+}
+.section h1,
+h2,
+h3,
+p {
+    position: absolute;
+    font-weight: 200;
+}
+
+.section h1 {
+    font-family: 'batangb';
+    font-size: 2.5rem;
+}
+
+.section h2 {
+    font-family: 'batangb';
+    font-size: 1.5rem;
+}
+
+.section h3 {
+    font-family: 'batangb';
+    font-size: 1.8rem;
+}
+
+.section p {
+    font-family: 'batangr';
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+.section1 h1,
+.section3 h1 {
+    top: 40%;
+    left: 10%;
+}
+
+.section2 h1 {
+    top: 40%;
+    right: 23%;
+}
+
+.section1 p,
+.section3 p {
+    width: 25%;
+    top: 60%;
+    left: 10%;
+}
+
+.section2 p {
+    width: 25%;
+    top: 60%;
+    right: 10%;
+}
+
+.section .filter {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    width: 45%;
+    height: 100%;
+}
+
+/* section1 */
+.section1 {
+    width: 100%;
+    height: 960px;
+    background-image: url(../images/garden.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* section2 */
+.section2 {
+    width: 100%;
+    height: 960px;
+    background-image: url(../images/animal.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.section2 .filter {
+    position: absolute;
+    top: 0; right: 0;
+}
+
+
+/* section3 */
+.section3 {
+    width: 100%;
+    height: 960px;
+    background-image: url(../images/babekyu.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* section4 */
+.section4 {
+    width: 100%;
+    height: 960px;
+    background-image: url(../images/ending.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.section4 h2 {
+    top: 60%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section4 h3 {
+    top: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+/* footer */
+
+
+.fp-auto-height {
+    background-color: #1b1b1b;
+    color: #cccccc;
+    padding: 30px 0;
+    font-size: 13px;
+    height: 200px;
+}
+
+
+.fp-auto-height .logo {
+    background-image: url(../images/logo.png);
+    width: 154px;
+    height: 44px;
+    position: absolute;
+    left: 5%;
+    top: 30%;
+}
+
+.f1 {
+    display: flex;
+    gap: 30px;
+    position: relative;
+    left: 20%;
+}
+
+.f1 span a {
+    color: #808080;
+    text-decoration: none;
+    padding: 5px 8px;
+    border-radius: 3px;
+    transition: color 0.3s, background-color 0.3s;
+    font-family: 'titlel';
+    font-size: 1rem;
+}
+
+.f1 span a:hover {
+    color: #ffffff;
+    background-color: #404040;
+}
+
+
+.f2,
+.f3 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 10%;
+}
+
+.f2 span,
+.f3 span {
+    color: #808080;
+}
+.f2-3 {
+    display: flex;
+    margin: 30px 250px;
+}
+.f4 {
+    padding: 10px;
+    position: absolute;
+    bottom: 5%;
+    right: 10%;
+}
+
+.f4 span {
+    color: #999999;
+}
+
+
+/* 팝업 */
+.overlay {
+    position: fixed;
+    top: 15%;
+    right: 15%;
+    width: 45%;
+    height: 50%;
+    display: none;
+    z-index: 999;
+}
+.overlay span {
+    font-family: 'titlel';
+    font-size: 1rem;
+}
+.overlay h1 {
+    font-family: 'batangb';
+    font-weight: 300;
+}
+.popup {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(5px);
+    display: flex;
+    padding: 30px;
+    border-radius: 30px;
+    gap: 50px;
+    height: 600px;
+}
+.popup h1 {
+    color: #fff;
+    font-size: 1.5rem;
+    margin-left: 30px;
+    margin-bottom: 40px;
+}
+
+.p1,
+.p2 {
+    width: 50%;
+}
+
+.price-table {
+    border: rgba(255, 255, 255, 0) 1px solid;
+    border-radius: 30px;
+    background-color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    padding: 40px;
+    flex-direction: column;
+    gap: 30px;
+    height: 450px;
+    width: 350px;
+}
+
+.price-row {
+    margin: 8px 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 13px;
+}
+
+.price-row .green {
+    color: #266612;
+}
+
+form input[type="date"],
+form select {
+    width: 100%; height: 50px;
+    border: 1px solid #ffffff;
+    border-radius: 50px;
+    margin: 30px 0;
+}
+.date {
+    padding: 20px;
+    font-size: 12px;
+}
+.people {
+    background-color: #fff;
+    border-radius: 50px;
+    width: 100%; height: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 20px 0 ;
+}
+
+.people label {
+    font-size: 13px;
+}
+
+.people select {
+    width: 80px;
+    font-size: 12px;
+
+}
+.select2 {
+    margin: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    height: 50px; width: 100%;
+    border-radius: 50px;
+    background-color: #fff;
+    margin: 50px 0;
+}
+.select2 label {
+    line-height: 50px;
+    font-size: 13px;
+    margin-left: 20px;
+}
+.select2 select {
+    display: block;
+    width: 100px; height: 30px;
+    line-height: 40px;
+    margin: 10px;
+    font-size: 12px;
+}
+.close-btn {
+    color: #266612;
+    background-color: #fff;
+    border-radius: 50px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-left: 30%;
+}
+
+.close-btn:hover {
+    background-color: #266612;
+    color: #fff;
+    transition: all .3s;
+}
+
+.open-btn {
+    display: block;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    position: fixed;
+    top: 85%;
+    right: 8%;
+    color: #266612;
+    border: 1px solid #fff;
+    border-radius: 50px;
+    box-shadow:0 0 10px 0 #fff;
+}
+
+.open-btn:hover {
+    background-color: #266612;
+    color: #fff;
+    transition: all .3s;
+}

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>서운동산</title>
+    <link rel="icon" href="/images/favicon.png">
+    <link rel="stylesheet" href="css/fullpage.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/index.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://github.com/alvarotrigo/fullPage.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/fullpage.js"></script>
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <!-- 로고 -->
+        <div class="logo"><a href="#"><img src="images/logo.png" alt="logo"></a></div>
+        <!-- 드롭다운메뉴 -->
+        <div class="dropdown">
+            <ul>
+                <li class="menu-greendot"><a href="#">이용안내</a>
+                    <ul>
+                        <li><a href="#">입장 안내</a></li>
+                        <li><a href="#">체험 안내</a></li>
+                        <li><a href="#">펜션 안내</a></li>
+                    </ul>
+                </li>
+                <li class="menu-greendot"><a href="#">예약하기</a>
+                    <ul>
+                        <li><a href="#">펜션 예약</a>
+                        <li><a href="#">체험 예약</a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-greendot"><a href="#">공지사항</a>
+                    <ul>
+                        <li><a href="#">행사일정</a></li>
+                        <li><a href="#">이벤트</a></li>
+                    </ul>
+                </li>
+                <li class="menu-greendot"><a href="#">고객센터</a>
+                    <ul>
+                        <li><a href="#">공지사항</a></li>
+                        <li><a href="#">문의하기</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <!-- 헤더블러 진하기  -->
+    <script>
+        $(function () {
+            $(window).scroll(function () {
+                if ($(window).scrollTop() >= 960) {
+                    $('header').css('background-color', 'rgba(27, 27, 27, 0.6)');
+                } else {
+                    $('header').css('background-color', 'rgba(27, 27, 27, 0.2)');
+                }
+            });
+        });
+    </script>
+
+    <main>
+        <!-- 섹션 -->
+        <div id="fullpage">
+            <!-- Swiper HTML 구조 -->
+            <section class="slide section">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <h1>"쉼표가 필요한 당신에게, 자연을 선물합니다."</h1>
+                            <h2>잊고 지냈던 <span>여유</span> 를 되찾고 싶을 때,</h2>
+                            <h2>나무의 향기와 동물들의 숨결이 전해지는 이곳으로 초대합니다.</h2>
+                            <img src="images/main1.png" alt="Slide1">
+                        </div>
+                        <div class="swiper-slide sright">
+                            <h2>울창한 숲길을 따라 걷다 보면 마주치는 자연의 소리,</h2>
+                            <h2>그리고 마당을 자유롭게 뛰노는 동물 친구들.</h2><img src="images/main2.png" alt="Slide2">
+                        </div>
+                        <div class="swiper-slide">
+                            <h1>"동물과 함께하는 작은 숲속 여행"</h1>
+                            <h2>작은 손에 사료를 쥐여주고, 눈을 맞추며 웃음 짓는 순간들</h2>
+                            <h2>서운동산에서는 도시에서 느낄 수 없는 <span>감성</span> 가득한 여행이 펼쳐집니다.</h2><img src="images/main3.png" alt="Slide3">
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="section1 section" data-menuanchor="page1">
+                <div class="filter"></div>
+                <h1 class="animate__fadeInLeft"><span><img src="images/greenpoint.png" alt="spot"></span>산책로 & 정원
+                </h1>
+                <p class="animate__fadeInLeft">서운동산의 중심을 잇는 산책로는 약 1km 코스로, 사계절 내내 다른 풍경을 선사합니다. 각 구간에는 테마정원이 조성되어
+                    있어 휴식과 사진 촬영 모두 즐길 수 있습니다.
+                </p>
+            </div>
+            <div class="section2 section">
+                <div class="filter"></div>
+                <h1 class="section2-text animate__fadeInRight"><span><img src="images/greenpoint.png"
+                            alt="spot"></span>동물 체험장</h1>
+                <p class="section2-text animate__fadeInRight">토끼, 기니피그, 닭, 양, 거북이, 조랑말 등 다양한 동물과 교감 할 수 있는 공간입니다. 일부
+                    동물에게는 직접 먹이주기 체험이
+                    가능하며, 주말엔 조랑말 타기 체험도 진행됩니다.</p>
+            </div>
+            <div class="section3 section">
+                <div class="filter"></div>
+                <h1 class="animate__fadeInLeft"><span><img src="images/greenpoint.png" alt="spot"></span>펜션 & 바비큐장
+                </h1>
+                <p class="animate__fadeInLeft">조용한 숲 속에 위치한 독채형 펜션은 가족 / 단체 모두에게 적합하며, 바비큐장도 완비되어 있어 저녁엔 캠핑 분위기를 낼 수
+                    있습니다.</p>
+            </div>
+            <div class="section4 section">
+                <h3 class="animate__fadeIn">도심과 거리를 두고, 나에게로 가까워지는 곳</h3>
+                <h2 class="animate__fadeIn">서운동산</h2>
+            </div>
+
+            <!-- footer -->
+            <div class="section fp-auto-height">
+                <div class="logo"></div>
+                <div class="f1">
+                    <span><a href="#">이용약관</a></span>
+                    <span><a href="#">개인정보 취급방침</a></span>
+                    <span><a href="#">찾아오시는 길</a></span>
+                    <span><a href="#">사이트맵</a></span>
+                </div>
+                <div class="f2-3">
+                    <div class="f2">
+                        <span>통신판매업 신고 : 제 2015 - 경기 포천 - 0241 호</span>
+                        <span>주소 : 경기도 포천시 내진로 9번길 237 번지</span>
+                        <span>전화 : 031 - 533 - 9000</span>
+                    </div>
+                    <div class="f3">
+                        <span>사업자 등록번호 : 127- 39 -360356</span>
+                        <span>대표이사 : 이해연</span>
+                    </div>
+                </div>
+                <div class="f4">
+                    <span>Copyright 서운동산, ALL RIGHT RESERVED.</span>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- 푸터 -->
+
+    <!-- 팝업 -->
+    <button class="open-btn" onclick="openPopup()">빠른예약</button>
+
+    <div class="overlay" id="popupOverlay">
+        <div class="popup">
+            <div class="p1">
+                <h1>요금표</h1>
+                <div class="price-table">
+                    <div class="price-row">
+                        <span>유아 ( 36개월 미만 )</span>
+                        <span class="green">무료 입장</span>
+                    </div>
+                    <div class="price-row">
+                        <span>포천 시민</span>
+                        <span class="green">5,000 원</span>
+                    </div>
+                    <div class="price-row">
+                        <span>소인 ( 36개월 ~ 14세 이하 )</span>
+                        <span class="green">5,000 원</span>
+                    </div>
+                    <div class="price-row">
+                        <span>노약자 / 장애인 / 국가유공자</span>
+                        <span class="green">5,000 원</span>
+                    </div>
+                    <div class="price-row">
+                        <span>성인 ( 15세 이상 )</span>
+                        <span class="green">7,000 원</span>
+                    </div>
+                    <div class="price-row">
+                        <span>어린이 단체 ( 소풍 )</span>
+                        <span class="green">4,000 원</span>
+                    </div>
+                </div>
+            </div>
+            <div class="p2">
+                <h1>예약 하기</h1>
+                <div class="price-table">
+                    <form action="#" method="post">
+                        <input class="date" type="date">
+                        <div class="people">
+                            <div>
+                                <label for="adult">예약인원</label>
+                                <select name="adult" id="adult">
+                                    <option value="1">어른 1명</option>
+                                    <option value="2">어른 2명</option>
+                                    <option value="3">어른 3명</option>
+                                    <option value="4">어른 4명</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="child"></label>
+                                <select name="child" id="child">
+                                    <option value="1">아이 1명</option>
+                                    <option value="2">아이 2명</option>
+                                    <option value="3">아이 3명</option>
+                                    <option value="4">아이 4명</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="select2">
+                            <label for="list">예약 항목</label>
+                            <select name="list" id="list">
+                                <option value="pension">펜션</option>
+                                <option value="animals">동물 체험</option>
+                                <option value="restaurant">레스토랑</option>
+                                <option value="position">입장</option>
+
+                            </select>
+                        </div>
+                        <button class="close-btn" type="button" onclick="closePopup()">예약 하기</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--  팝업제이쿼리  -->
+    <script>
+        function openPopup() {
+            document.getElementById('popupOverlay').style.display = 'flex';
+        }
+
+        function closePopup() {
+            document.getElementById('popupOverlay').style.display = 'none';
+        }
+    </script>
+
+    <script>
+        const swiper = new Swiper(".mySwiper", {
+            autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+            },
+            loop: true,
+            slidesPerView: 1,
+            autoHeight: true,
+            speed: 2000,
+        });
+    </script>
+
+</body>
+
+</html>
